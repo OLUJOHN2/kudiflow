@@ -102,7 +102,7 @@ export default function OtpPage({ setPage }: Props) {
 
       {/* Card */}
       <div className="flex-1 flex items-center justify-center px-4 py-6">
-        <div className="w-full max-w-[420px] bg-white rounded-2xl shadow-lg shadow-gray-200/60 p-8 md:p-10">
+        <div className="w-full 'max-w-105' bg-white rounded-2xl shadow-lg shadow-gray-200/60 p-8 md:p-10">
           <h2 className="text-[24px] font-black text-[#0b1426] text-center mb-2">
             Verify Your Identity
           </h2>
