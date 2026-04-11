@@ -42,7 +42,6 @@ const methods = [
 
 export default function AddMoneyModal({ open, onClose }: Props) {
   const [step, setStep] = useState<Step>("method");
-  const [method, setMethod] = useState("");
   const [amount, setAmount] = useState("");
   const [copied, setCopied] = useState(false);
   const [loading, setLoading] = useState(false);
@@ -51,7 +50,6 @@ export default function AddMoneyModal({ open, onClose }: Props) {
 
   const handleClose = () => {
     setStep("method");
-    setMethod("");
     setAmount("");
     onClose();
   };
@@ -87,7 +85,6 @@ export default function AddMoneyModal({ open, onClose }: Props) {
             <button
               key={m.id}
               onClick={() => {
-                setMethod(m.id);
                 setStep(m.id === "bank" ? "bank" : "card");
               }}
               className="w-full flex items-center gap-4 p-4 border-2 border-gray-100 hover:border-[#2ecc71] rounded-xl transition-all text-left group"

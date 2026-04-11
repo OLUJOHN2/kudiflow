@@ -62,7 +62,7 @@ export default function ReceiveModal({ open, onClose }: Props) {
               </div>
               <button
                 onClick={() => handleCopy(label, value)}
-                className="w-8 h-8 rounded-lg bg-white border border-gray-200 flex items-center justify-center hover:bg-gray-100 transition-all shrink-0"
+                className="w-8 h-8 rounded-lg bg-white border border-gray-200 flex items-center justify-center hover:bg-gray-100 transition-all"
               >
                 {copied === label ? (
                   <Check size={13} className="text-green-600" />

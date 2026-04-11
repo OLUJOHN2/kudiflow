@@ -90,7 +90,7 @@ export default function KycPage({ setPage }: Props) {
             {steps.map(({ n, label, sub, active }) => (
               <div key={n} className="flex items-start gap-3">
                 <div
-                  className={`w-7 h-7 rounded-full flex items-center justify-center text-[12px] font-bold flex-shrink-0 mt-0.5
+                  className={`w-7 h-7 rounded-full flex items-center justify-center text-[12px] font-bold mt-0.5
                   ${active ? "bg-[#2ecc71] text-white" : "bg-gray-200 text-gray-500"}`}
                 >
                   {n}
@@ -198,7 +198,7 @@ export default function KycPage({ setPage }: Props) {
 
           {/* Why required */}
           <div className="mt-6 bg-gray-50 rounded-xl p-4 flex gap-3">
-            <div className="w-7 h-7 rounded-full bg-[#0b1426] flex items-center justify-center flex-shrink-0 mt-0.5">
+            <div className="w-7 h-7 rounded-full bg-[#0b1426] flex items-center justify-center shrink-0 mt-0.5">
               <Info size={13} className="text-white" />
             </div>
             <div>

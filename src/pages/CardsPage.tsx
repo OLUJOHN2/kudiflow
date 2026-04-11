@@ -92,7 +92,7 @@ export default function CardsPage() {
               <p className="text-white font-bold text-[14px] italic">
                 KudiFlow Platinum
               </p>
-              <div className="w-10 h-7 bg-gradient-to-br from-amber-300 to-yellow-500 rounded-sm" />
+              <div className="w-10 h-7 bg-linear-to-br from-amber-300 to-yellow-500 rounded-sm" />
             </div>
             <div>
               <div className="flex gap-2 mb-2">
@@ -231,7 +231,7 @@ export default function CardsPage() {
                   className="flex items-center gap-3 py-3.5 first:pt-0 last:pb-0"
                 >
                   <div
-                    className={`w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0 ${tx.iconBg}`}
+                    className={`w-10 h-10 rounded-xl flex items-center justify-center ${tx.iconBg}`}
                   >
                     <tx.icon size={16} className={tx.iconColor} />
                   </div>

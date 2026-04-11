@@ -105,7 +105,7 @@ export default function LoansPage({ setPage: _setPage }: Props) {
             {loanHistory.map(loan => (
               <div key={loan.id} className="flex flex-col md:grid md:grid-cols-[2fr_1.4fr_1.4fr_1fr] gap-3 items-start md:items-center px-2 py-4">
                 <div className="flex items-center gap-3">
-                  <div className={`w-9 h-9 rounded-lg flex items-center justify-center flex-shrink-0 ${loan.iconBg}`}>
+                  <div className={`w-9 h-9 rounded-lg flex items-center justify-center shrink-0 ${loan.iconBg}`}>
                     <loan.icon size={15} className={loan.iconColor} />
                   </div>
                   <div>
@@ -200,10 +200,10 @@ export default function LoansPage({ setPage: _setPage }: Props) {
           >
             <div className="flex justify-center mb-3">
               <div className="flex -space-x-3">
-                <div className="w-12 h-16 rounded-t-full bg-gradient-to-b from-amber-300 to-amber-500 flex items-end justify-center pb-1">
+                <div className="w-12 h-16 rounded-t-full bg-linear-to-b from-amber-300 to-amber-500 flex items-end justify-center pb-1">
                   <div className="w-6 h-6 rounded-full bg-amber-200" />
                 </div>
-                <div className="w-12 h-16 rounded-t-full bg-gradient-to-b from-blue-300 to-blue-500 flex items-end justify-center pb-1">
+                <div className="w-12 h-16 rounded-t-full bg-linear-to-b from-blue-300 to-blue-500 flex items-end justify-center pb-1">
                   <div className="w-6 h-6 rounded-full bg-blue-200" />
                 </div>
               </div>

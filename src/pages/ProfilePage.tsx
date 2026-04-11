@@ -46,7 +46,7 @@ export default function ProfilePage({ setPage }: Props) {
         <div className="bg-white rounded-2xl border border-gray-100 p-6">
           <div className="flex items-start gap-4 mb-6 flex-wrap">
             <div className="relative">
-              <div className="w-20 h-20 rounded-2xl bg-gradient-to-br from-teal-400 to-blue-600 overflow-hidden flex items-center justify-center">
+              <div className="w-20 h-20 rounded-2xl bg-linear-to-br from-teal-400 to-blue-600 overflow-hidden flex items-center justify-center">
                 <span className="text-2xl font-black text-white">AS</span>
               </div>
               <button className="absolute -bottom-1 -right-1 w-7 h-7 bg-white border border-gray-200 rounded-full flex items-center justify-center shadow-sm hover:bg-gray-50 transition-all">
@@ -77,7 +77,7 @@ export default function ProfilePage({ setPage }: Props) {
                 Email Address
               </p>
               <div className="flex items-center gap-2 bg-gray-50 rounded-xl px-3 py-2.5">
-                <Mail size={13} className="text-gray-400 flex-shrink-0" />
+                <Mail size={13} className="text-gray-400 shrink-0" />
                 <p className="text-[13px] text-gray-700 truncate">
                   a.sterling@example.com
                 </p>
@@ -88,7 +88,7 @@ export default function ProfilePage({ setPage }: Props) {
                 Phone Number
               </p>
               <div className="flex items-center gap-2 bg-gray-50 rounded-xl px-3 py-2.5">
-                <Phone size={13} className="text-gray-400 flex-shrink-0" />
+                <Phone size={13} className="text-gray-400 shrink-0" />
                 <p className="text-[13px] text-gray-700">+1 (555) 012-3456</p>
               </div>
             </div>
@@ -99,7 +99,7 @@ export default function ProfilePage({ setPage }: Props) {
               Legal Residential Address
             </p>
             <div className="flex items-center gap-2 bg-gray-50 rounded-xl px-3 py-2.5">
-              <MapPin size={13} className="text-gray-400 flex-shrink-0" />
+              <MapPin size={13} className="text-gray-400 shrink-0" />
               <p className="text-[13px] text-gray-700">
                 221B Baker St, London, NW1 6XE
               </p>
@@ -127,7 +127,7 @@ export default function ProfilePage({ setPage }: Props) {
               Fully Verified
             </p>
             <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 rounded-full bg-[#2ecc71] flex items-center justify-center flex-shrink-0">
+              <div className="w-10 h-10 rounded-full bg-[#2ecc71] flex items-center justify-center shrink-0">
                 <CheckCircle size={18} className="text-white" />
               </div>
               <div>
@@ -200,7 +200,7 @@ export default function ProfilePage({ setPage }: Props) {
                 key={name}
                 className="flex items-center gap-3 bg-gray-50 rounded-xl p-3.5"
               >
-                <div className="w-10 h-10 rounded-lg bg-white border border-gray-200 flex items-center justify-center flex-shrink-0">
+                <div className="w-10 h-10 rounded-lg bg-white border border-gray-200 flex items-center justify-center shrink-0">
                   <Icon size={16} className="text-gray-600" />
                 </div>
                 <div>
