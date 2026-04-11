@@ -40,7 +40,7 @@ const presets = ["$100", "$500", "$1,000", "Max"];
 interface Props {
   setPage: (p: Page) => void;
 }
-export default function PaymentsPage({ setPage: _setPage }: Props) {
+export default function PaymentsPage({ setPage }: Props) {
   const [selectedRecipient, setSelectedRecipient] = useState(1);
   const [showSuccess, setShowSuccess] = useState(false);
   const [amount, setAmount] = useState("1,200.00");
@@ -179,7 +179,10 @@ export default function PaymentsPage({ setPage: _setPage }: Props) {
                 <p className="text-[14px] font-bold text-[#0b1426]">
                   Choose Recipient
                 </p>
-                <button className="flex items-center gap-1 text-[12px] font-semibold text-green-600 hover:text-green-700 transition-colors">
+                <button
+                  onClick={() => setPage("add-recipient")}
+                  className="flex items-center gap-1 text-[12px] font-semibold text-green-600 hover:text-green-700 transition-colors"
+                >
                   <Plus size={13} />
                   Add New
                 </button>
