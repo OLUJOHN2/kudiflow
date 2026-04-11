@@ -4,7 +4,6 @@ import {
   EyeOff,
   Wallet,
   Plus,
-  ChevronRight,
   Send,
   Download,
   Landmark,
@@ -14,12 +13,11 @@ import {
   Zap,
   Users,
   ArrowDownLeft,
-  Users2,
 } from "lucide-react";
 import type { Page } from "../App";
 
 interface Props {
-  setActivePage: (p: Page) => void;
+  setPage: (p: Page) => void;
 }
 
 const transactions = [
@@ -89,7 +87,7 @@ const insightBars = [
   { h: 75, active: true },
 ];
 
-export default function HomePage({ setActivePage }: Props) {
+export default function HomePage({ setPage }: Props) {
   const [balanceVisible, setBalanceVisible] = useState(true);
 
   return (
@@ -203,13 +201,13 @@ export default function HomePage({ setActivePage }: Props) {
             {
               label: "Send",
               icon: Send,
-              onClick: () => setActivePage("payments"),
+              onClick: () => setPage("payments"),
             },
             { label: "Receive", icon: Download, onClick: () => {} },
             {
               label: "Loan",
               icon: Landmark,
-              onClick: () => setActivePage("loans"),
+              onClick: () => setPage("loans"),
             },
             { label: "Pay Bills", icon: Receipt, onClick: () => {} },
           ].map(({ label, icon: Icon, onClick }) => (

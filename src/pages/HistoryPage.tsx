@@ -1,5 +1,4 @@
 import { useState } from "react";
-import type { Page } from "../App";
 import {
   Download,
   FileText,
@@ -11,10 +10,6 @@ import {
   Users,
   AlertTriangle,
 } from "lucide-react";
-
-interface Props {
-  setPage: (p: Page) => void;
-}
 
 type Filter = "All" | "Credit" | "Debit" | "Pending";
 
@@ -161,7 +156,7 @@ const allTx = [
   },
 ];
 
-export default function HistoryPage({ setPage }: Props) {
+export default function HistoryPage() {
   const [filter, setFilter] = useState<Filter>("All");
   const [search, setSearch] = useState("");
   const [currentPage, setCurrentPage] = useState(1);
@@ -271,7 +266,7 @@ export default function HistoryPage({ setPage }: Props) {
               </div>
               <div className="flex items-center gap-3">
                 <div
-                  className={`w-9 h-9 rounded-xl flex items-center justify-center flex-shrink-0 ${tx.iconBg}`}
+                  className={`w-9 h-9 rounded-xl flex items-center justify-center shrink-0 ${tx.iconBg}`}
                 >
                   <tx.icon size={15} className={tx.iconColor} />
                 </div>

@@ -28,7 +28,7 @@ export default function Topbar({ activePage, setPage, onMenuClick }: Props) {
         <Menu size={18} />
       </button>
 
-      <div className="relative flex-1 max-w-[400px]">
+      <div className="relative flex-1 max-w-100">
         <Search
           size={14}
           className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400"
@@ -56,7 +56,7 @@ export default function Topbar({ activePage, setPage, onMenuClick }: Props) {
         </button>
         <button
           onClick={() => setPage("profile")}
-          className="w-9 h-9 rounded-full bg-gradient-to-br from-[#0b1426] to-[#1a3353] flex items-center justify-center text-white text-[12px] font-bold"
+          className="w-9 h-9 rounded-full bg-linear-to-br from-[#0b1426] to-[#1a3353] flex items-center justify-center text-white text-[12px] font-bold"
         >
           AS
         </button>

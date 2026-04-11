@@ -1,5 +1,4 @@
 import { useState } from "react";
-import type { Page } from "../App";
 import {
   Eye,
   Snowflake,
@@ -10,10 +9,6 @@ import {
   Plane,
   Download,
 } from "lucide-react";
-
-interface Props {
-  setPage: (p: Page) => void;
-}
 
 const activity = [
   {
@@ -62,7 +57,7 @@ const activity = [
   },
 ];
 
-export default function CardsPage({ setPage }: Props) {
+export default function CardsPage() {
   const [onlineTx, setOnlineTx] = useState(true);
   const [intlUsage, setIntlUsage] = useState(false);
   const [pinVisible, setPinVisible] = useState(false);

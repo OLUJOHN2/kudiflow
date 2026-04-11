@@ -39,9 +39,9 @@ export default function Sidebar({ activePage, setPage, open, onClose }: Props) {
 
   return (
     <aside
-      className={`fixed left-0 top-0 bottom-0 w-[220px] bg-white border-r border-gray-100 flex flex-col z-50 transition-transform duration-200 ${open ? "translate-x-0" : "-translate-x-full lg:translate-x-0"}`}
+      className={`fixed left-0 top-0 bottom-0 w-55 bg-white border-r border-gray-100 flex flex-col z-50 transition-transform duration-200 ${open ? "translate-x-0" : "-translate-x-full lg:translate-x-0"}`}
     >
-      <div className="px-5 py-[20px] border-b border-gray-100 flex items-center justify-between">
+      <div className="px-5 py-5 border-b border-gray-100 flex items-center justify-between">
         <div>
           <p className="font-black text-[17px] text-[#0b1426] tracking-tight leading-none">
             KUDIFLOW
@@ -68,7 +68,7 @@ export default function Sidebar({ activePage, setPage, open, onClose }: Props) {
               className={`relative flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-[13px] font-medium w-full text-left transition-all duration-150 ${active ? "bg-[#e8f8f0] text-[#27ae60] font-semibold" : "text-gray-500 hover:bg-gray-50 hover:text-gray-800"}`}
             >
               {active && (
-                <span className="absolute right-0 top-[20%] bottom-[20%] w-[3px] bg-[#2ecc71] rounded-l-sm" />
+                <span className="absolute right-0 top-[20%] bottom-[20%] w-0.75 bg-[#2ecc71] rounded-l-sm" />
               )}
               <Icon
                 size={15}
